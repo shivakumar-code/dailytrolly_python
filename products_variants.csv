@@ -1,0 +1,487 @@
+﻿product_id,variant_sku,variant_id,section,name,brand,type,unit,price_inr,price_source,category,status,notes,image_file_name,sort_order
+KS0001,KS0001-0001,1,Rice,Regular Rice Cow Brand,Cow Brand,Regular Rice,50 g,4.5,Ready,Rice,Ready,,,1
+KS0001,KS0001-0002,2,Rice,Regular Rice Cow Brand,Cow Brand,Regular Rice,100 g,9,Ready,Rice,Ready,,,1
+KS0001,KS0001-0003,3,Rice,Regular Rice Cow Brand,Cow Brand,Regular Rice,200 g,18,Ready,Rice,Ready,,,1
+KS0001,KS0001-0004,4,Rice,Regular Rice Cow Brand,Cow Brand,Regular Rice,250 g,23,Ready,Rice,Ready,,,1
+KS0001,KS0001-0005,5,Rice,Regular Rice Cow Brand,Cow Brand,Regular Rice,500 g,45,Ready,Rice,Ready,,,1
+KS0001,KS0001-0006,6,Rice,Regular Rice Cow Brand,Cow Brand,Regular Rice,1 kg,90,Ready,Rice,Ready,,,1
+KS0001,KS0001-0007,7,Rice,Regular Rice Cow Brand,Cow Brand,Regular Rice,2 kg,180,Ready,Rice,Ready,,,1
+KS0001,KS0001-0008,8,Rice,Regular Rice Cow Brand,Cow Brand,Regular Rice,26 kg,2100,Ready,Rice,Ready,,,1
+KS0002,KS0002-0009,9,Rice,Regular Rice Mahateja,Mahateja,Regular Rice,50 g,4.25,Ready,Rice,Ready,,,2
+KS0002,KS0002-0010,10,Rice,Regular Rice Mahateja,Mahateja,Regular Rice,100 g,8.5,Ready,Rice,Ready,,,2
+KS0002,KS0002-0011,11,Rice,Regular Rice Mahateja,Mahateja,Regular Rice,200 g,17,Ready,Rice,Ready,,,2
+KS0002,KS0002-0012,12,Rice,Regular Rice Mahateja,Mahateja,Regular Rice,250 g,22,Ready,Rice,Ready,,,2
+KS0002,KS0002-0013,13,Rice,Regular Rice Mahateja,Mahateja,Regular Rice,500 g,43,Ready,Rice,Ready,,,2
+KS0002,KS0002-0014,14,Rice,Regular Rice Mahateja,Mahateja,Regular Rice,1 kg,85,Ready,Rice,Ready,,,2
+KS0002,KS0002-0015,15,Rice,Regular Rice Mahateja,Mahateja,Regular Rice,2 kg,170,Ready,Rice,Ready,,,2
+KS0002,KS0002-0016,16,Rice,Regular Rice Mahateja,Mahateja,Regular Rice,26 kg,2050,Ready,Rice,Ready,,,2
+KS0003,KS0003-0017,17,Rice,Regular Rice Gajaraj,Gajaraj,Regular Rice,50 g,3.75,Ready,Rice,Ready,,,3
+KS0003,KS0003-0018,18,Rice,Regular Rice Gajaraj,Gajaraj,Regular Rice,100 g,7.5,Ready,Rice,Ready,,,3
+KS0003,KS0003-0019,19,Rice,Regular Rice Gajaraj,Gajaraj,Regular Rice,200 g,15,Ready,Rice,Ready,,,3
+KS0003,KS0003-0020,20,Rice,Regular Rice Gajaraj,Gajaraj,Regular Rice,250 g,19,Ready,Rice,Ready,,,3
+KS0003,KS0003-0021,21,Rice,Regular Rice Gajaraj,Gajaraj,Regular Rice,500 g,38,Ready,Rice,Ready,,,3
+KS0003,KS0003-0022,22,Rice,Regular Rice Gajaraj,Gajaraj,Regular Rice,1 kg,75,Ready,Rice,Ready,,,3
+KS0003,KS0003-0023,23,Rice,Regular Rice Gajaraj,Gajaraj,Regular Rice,2 kg,150,Ready,Rice,Ready,,,3
+KS0003,KS0003-0024,24,Rice,Regular Rice Gajaraj,Gajaraj,Regular Rice,26 kg,1850,Ready,Rice,Ready,,,3
+KS0004,KS0004-0025,25,Rice,dawat(queen of punjab),Daawat (Queen of Punjab),Basmati Rice,50 g,6,Ready,Rice,Ready,,,4
+KS0004,KS0004-0026,26,Rice,dawat(queen of punjab),Daawat (Queen of Punjab),Basmati Rice,100 g,12,Ready,Rice,Ready,,,4
+KS0004,KS0004-0027,27,Rice,dawat(queen of punjab),Daawat (Queen of Punjab),Basmati Rice,200 g,24,Ready,Rice,Ready,,,4
+KS0004,KS0004-0028,28,Rice,dawat(queen of punjab),Daawat (Queen of Punjab),Basmati Rice,250 g,30,Ready,Rice,Ready,,,4
+KS0004,KS0004-0029,29,Rice,dawat(queen of punjab),Daawat (Queen of Punjab),Basmati Rice,500 g,60,Ready,Rice,Ready,,,4
+KS0004,KS0004-0030,30,Rice,dawat(queen of punjab),Daawat (Queen of Punjab),Basmati Rice,1 kg,120,Ready,Rice,Ready,,,4
+KS0004,KS0004-0031,31,Rice,dawat(queen of punjab),Daawat (Queen of Punjab),Basmati Rice,2 kg,240,Ready,Rice,Ready,,,4
+KS0005,KS0005-0032,32,Rice,Basmati Rice Daawat (Mughal Basha),Daawat (Mughal Basha),Basmati Rice,50 g,6.25,Ready,Rice,Ready,,,5
+KS0005,KS0005-0033,33,Rice,Basmati Rice Daawat (Mughal Basha),Daawat (Mughal Basha),Basmati Rice,100 g,12.5,Ready,Rice,Ready,,,5
+KS0005,KS0005-0034,34,Rice,Basmati Rice Daawat (Mughal Basha),Daawat (Mughal Basha),Basmati Rice,200 g,25,Ready,Rice,Ready,,,5
+KS0005,KS0005-0035,35,Rice,Basmati Rice Daawat (Mughal Basha),Daawat (Mughal Basha),Basmati Rice,500 g,62.5,Ready,Rice,Ready,,,5
+KS0005,KS0005-0036,36,Rice,Basmati Rice Daawat (Mughal Basha),Daawat (Mughal Basha),Basmati Rice,1 kg,125,Ready,Rice,Ready,,,5
+KS0006,KS0006-0037,37,Rice,Sona Masoori Rice Cow Brand,Cow Brand,Sona Masoori Rice,50 g,4.5,Ready,Rice,Ready,,,6
+KS0006,KS0006-0038,38,Rice,Sona Masoori Rice Cow Brand,Cow Brand,Sona Masoori Rice,100 g,9,Ready,Rice,Ready,,,6
+KS0006,KS0006-0039,39,Rice,Sona Masoori Rice Cow Brand,Cow Brand,Sona Masoori Rice,200 g,18,Ready,Rice,Ready,,,6
+KS0006,KS0006-0040,40,Rice,Sona Masoori Rice Cow Brand,Cow Brand,Sona Masoori Rice,500 g,45,Ready,Rice,Ready,,,6
+KS0006,KS0006-0041,41,Rice,Sona Masoori Rice Cow Brand,Cow Brand,Sona Masoori Rice,1 kg,90,Ready,Rice,Ready,,,6
+KS0007,KS0007-0042,42,Rice,Sona Masoori Rice Mahateja,Mahateja,Sona Masoori Rice,50 g,4.25,Ready,Rice,Ready,,,7
+KS0007,KS0007-0043,43,Rice,Sona Masoori Rice Mahateja,Mahateja,Sona Masoori Rice,100 g,8.5,Ready,Rice,Ready,,,7
+KS0007,KS0007-0044,44,Rice,Sona Masoori Rice Mahateja,Mahateja,Sona Masoori Rice,200 g,17,Ready,Rice,Ready,,,7
+KS0007,KS0007-0045,45,Rice,Sona Masoori Rice Mahateja,Mahateja,Sona Masoori Rice,500 g,42.5,Ready,Rice,Ready,,,7
+KS0007,KS0007-0046,46,Rice,Sona Masoori Rice Mahateja,Mahateja,Sona Masoori Rice,1 kg,85,Ready,Rice,Ready,,,7
+KS0008,KS0008-0047,47,Rice,Sona Masoori Rice Gajaraj,Gajaraj,Sona Masoori Rice,50 g,3.75,Ready,Rice,Ready,,,8
+KS0008,KS0008-0048,48,Rice,Sona Masoori Rice Gajaraj,Gajaraj,Sona Masoori Rice,100 g,7.5,Ready,Rice,Ready,,,8
+KS0008,KS0008-0049,49,Rice,Sona Masoori Rice Gajaraj,Gajaraj,Sona Masoori Rice,200 g,15,Ready,Rice,Ready,,,8
+KS0008,KS0008-0050,50,Rice,Sona Masoori Rice Gajaraj,Gajaraj,Sona Masoori Rice,500 g,37.5,Ready,Rice,Ready,,,8
+KS0008,KS0008-0051,51,Rice,Sona Masoori Rice Gajaraj,Gajaraj,Sona Masoori Rice,1 kg,75,Ready,Rice,Ready,,,8
+KS0009,KS0009-0052,52,Rice,Brown Rice Loose,Loose,Brown Rice,50 g,4.5,Ready,Rice,Ready,,,9
+KS0009,KS0009-0053,53,Rice,Brown Rice Loose,Loose,Brown Rice,100 g,9,Ready,Rice,Ready,,,9
+KS0009,KS0009-0054,54,Rice,Brown Rice Loose,Loose,Brown Rice,200 g,18,Ready,Rice,Ready,,,9
+KS0009,KS0009-0055,55,Rice,Brown Rice Loose,Loose,Brown Rice,500 g,45,Ready,Rice,Ready,,,9
+KS0009,KS0009-0056,56,Rice,Brown Rice Loose,Loose,Brown Rice,1 kg,90,Ready,Rice,Ready,,,9
+KS0010,KS0010-0057,57,Rice,Brown Rice Kurnool,Kurnool,Brown Rice,50 g,4.5,Ready,Rice,Ready,,,10
+KS0010,KS0010-0058,58,Rice,Brown Rice Kurnool,Kurnool,Brown Rice,100 g,9,Ready,Rice,Ready,,,10
+KS0010,KS0010-0059,59,Rice,Brown Rice Kurnool,Kurnool,Brown Rice,200 g,18,Ready,Rice,Ready,,,10
+KS0010,KS0010-0060,60,Rice,Brown Rice Kurnool,Kurnool,Brown Rice,500 g,45,Ready,Rice,Ready,,,10
+KS0010,KS0010-0061,61,Rice,Brown Rice Kurnool,Kurnool,Brown Rice,1 kg,90,Ready,Rice,Ready,,,10
+KS0011,KS0011-0062,62,Pulses & Grains,wheat grains,Loose,Wheat Grains,50 g,4,Ready,Pulses & Grains,Ready,,,11
+KS0011,KS0011-0063,63,Pulses & Grains,wheat grains,Loose,Wheat Grains,100 g,8,Ready,Pulses & Grains,Ready,,,11
+KS0011,KS0011-0064,64,Pulses & Grains,wheat grains,Loose,Wheat Grains,200 g,16,Ready,Pulses & Grains,Ready,,,11
+KS0011,KS0011-0065,65,Pulses & Grains,wheat grains,Loose,Wheat Grains,500 g,40,Ready,Pulses & Grains,Ready,,,11
+KS0011,KS0011-0066,66,Pulses & Grains,wheat grains,Loose,Wheat Grains,1 kg,80,Ready,Pulses & Grains,Ready,,,11
+KS0012,KS0012-0067,67,Pulses & Grains,jonnalu(green),Loose,Jowar (Green),50 g,5.25,Ready,Pulses & Grains,Ready,,,12
+KS0012,KS0012-0068,68,Pulses & Grains,jonnalu(green),Loose,Jowar (Green),100 g,10.5,Ready,Pulses & Grains,Ready,,,12
+KS0012,KS0012-0069,69,Pulses & Grains,jonnalu(green),Loose,Jowar (Green),200 g,21,Ready,Pulses & Grains,Ready,,,12
+KS0012,KS0012-0070,70,Pulses & Grains,jonnalu(green),Loose,Jowar (Green),500 g,52.5,Ready,Pulses & Grains,Ready,,,12
+KS0012,KS0012-0071,71,Pulses & Grains,jonnalu(green),Loose,Jowar (Green),1 kg,105,Ready,Pulses & Grains,Ready,,,12
+KS0013,KS0013-0072,72,Pulses & Grains,jonnalu(white),Loose,Jowar (White),50 g,4,Ready,Pulses & Grains,Ready,,,13
+KS0013,KS0013-0073,73,Pulses & Grains,jonnalu(white),Loose,Jowar (White),100 g,8,Ready,Pulses & Grains,Ready,,,13
+KS0013,KS0013-0074,74,Pulses & Grains,jonnalu(white),Loose,Jowar (White),200 g,16,Ready,Pulses & Grains,Ready,,,13
+KS0013,KS0013-0075,75,Pulses & Grains,jonnalu(white),Loose,Jowar (White),500 g,40,Ready,Pulses & Grains,Ready,,,13
+KS0013,KS0013-0076,76,Pulses & Grains,jonnalu(white),Loose,Jowar (White),1 kg,80,Ready,Pulses & Grains,Ready,,,13
+KS0014,KS0014-0077,77,Pulses & Grains,sujjalu,Loose,Bajra (Sajjalu),50 g,4,Ready,Pulses & Grains,Ready,,,14
+KS0014,KS0014-0078,78,Pulses & Grains,sujjalu,Loose,Bajra (Sajjalu),100 g,8,Ready,Pulses & Grains,Ready,,,14
+KS0014,KS0014-0079,79,Pulses & Grains,sujjalu,Loose,Bajra (Sajjalu),200 g,16,Ready,Pulses & Grains,Ready,,,14
+KS0014,KS0014-0080,80,Pulses & Grains,sujjalu,Loose,Bajra (Sajjalu),500 g,40,Ready,Pulses & Grains,Ready,,,14
+KS0014,KS0014-0081,81,Pulses & Grains,sujjalu,Loose,Bajra (Sajjalu),1 kg,80,Ready,Pulses & Grains,Ready,,,14
+KS0015,KS0015-0082,82,Pulses & Grains,ragulu,Loose,Ragi (Ragulu),50 g,4,Ready,Pulses & Grains,Ready,,,15
+KS0015,KS0015-0083,83,Pulses & Grains,ragulu,Loose,Ragi (Ragulu),100 g,8,Ready,Pulses & Grains,Ready,,,15
+KS0015,KS0015-0084,84,Pulses & Grains,ragulu,Loose,Ragi (Ragulu),200 g,16,Ready,Pulses & Grains,Ready,,,15
+KS0015,KS0015-0085,85,Pulses & Grains,ragulu,Loose,Ragi (Ragulu),500 g,40,Ready,Pulses & Grains,Ready,,,15
+KS0015,KS0015-0086,86,Pulses & Grains,ragulu,Loose,Ragi (Ragulu),1 kg,80,Ready,Pulses & Grains,Ready,,,15
+KS0016,KS0016-0087,87,Atta & Flour,Wheat Atta Aashirvaad,Aashirvaad,Wheat Atta,1 kg,70,Ready,Atta & Flour,Ready,Sealed pack: list only the printed sizes,,16
+KS0016,KS0016-0088,88,Atta & Flour,Wheat Atta Aashirvaad,Aashirvaad,Wheat Atta,2 kg,120,Ready,Atta & Flour,Ready,Sealed pack: list only the printed sizes,,16
+KS0016,KS0016-0089,89,Atta & Flour,Wheat Atta Aashirvaad,Aashirvaad,Wheat Atta,5 kg,235,Ready,Atta & Flour,Ready,Sealed pack: list only the printed sizes,,16
+KS0017,KS0017-0090,90,Atta & Flour,Multigrain Atta Aashirvaad,Aashirvaad,Multigrain Atta,1 kg,80,Ready,Atta & Flour,Ready,Sealed pack,,17
+KS0017,KS0017-0091,91,Atta & Flour,Multigrain Atta Aashirvaad,Aashirvaad,Multigrain Atta,2 kg,140,Ready,Atta & Flour,Ready,Sealed pack,,17
+KS0018,KS0018-0092,92,Atta & Flour,Wheat Atta Loose,Loose,Wheat Atta,50 g,2.25,Ready,Atta & Flour,Ready,,,18
+KS0018,KS0018-0093,93,Atta & Flour,Wheat Atta Loose,Loose,Wheat Atta,100 g,4.5,Ready,Atta & Flour,Ready,,,18
+KS0018,KS0018-0094,94,Atta & Flour,Wheat Atta Loose,Loose,Wheat Atta,200 g,9,Ready,Atta & Flour,Ready,,,18
+KS0018,KS0018-0095,95,Atta & Flour,Wheat Atta Loose,Loose,Wheat Atta,500 g,22.5,Ready,Atta & Flour,Ready,,,18
+KS0018,KS0018-0096,96,Atta & Flour,Wheat Atta Loose,Loose,Wheat Atta,1 kg,45,Ready,Atta & Flour,Ready,,,18
+KS0018,KS0018-0097,97,Atta & Flour,Wheat Atta Loose,Loose,Wheat Atta,2 kg,90,Ready,Atta & Flour,Ready,,,18
+KS0019,KS0019-0098,98,Atta & Flour,Maida Loose,Loose,Maida,50 g,2.25,Ready,Atta & Flour,Ready,,,19
+KS0019,KS0019-0099,99,Atta & Flour,Maida Loose,Loose,Maida,100 g,4.5,Ready,Atta & Flour,Ready,,,19
+KS0019,KS0019-0100,100,Atta & Flour,Maida Loose,Loose,Maida,200 g,9,Ready,Atta & Flour,Ready,,,19
+KS0019,KS0019-0101,101,Atta & Flour,Maida Loose,Loose,Maida,500 g,22.5,Ready,Atta & Flour,Ready,,,19
+KS0019,KS0019-0102,102,Atta & Flour,Maida Loose,Loose,Maida,1 kg,45,Ready,Atta & Flour,Ready,,,19
+KS0020,KS0020-0103,103,Atta & Flour,Maida Lalitha,Lalitha,Maida,1 kg,60,Ready,Atta & Flour,Ready,Sealed pack,,20
+KS0021,KS0021-0104,104,Atta & Flour,Besan Loose (Gokul),Loose (Gokul),Besan,50 g,5.5,Ready,Atta & Flour,Ready,,,21
+KS0021,KS0021-0105,105,Atta & Flour,Besan Loose (Gokul),Loose (Gokul),Besan,100 g,11,Ready,Atta & Flour,Ready,,,21
+KS0021,KS0021-0106,106,Atta & Flour,Besan Loose (Gokul),Loose (Gokul),Besan,200 g,22,Ready,Atta & Flour,Ready,,,21
+KS0021,KS0021-0107,107,Atta & Flour,Besan Loose (Gokul),Loose (Gokul),Besan,500 g,55,Ready,Atta & Flour,Ready,,,21
+KS0021,KS0021-0108,108,Atta & Flour,Besan Loose (Gokul),Loose (Gokul),Besan,1 kg,110,Ready,Atta & Flour,Ready,,,21
+KS0022,KS0022-0109,109,Atta & Flour,Corn Flour Loose,Loose,Corn Flour,50 g,5.5,Ready,Atta & Flour,Ready,,,22
+KS0022,KS0022-0110,110,Atta & Flour,Corn Flour Loose,Loose,Corn Flour,100 g,11,Ready,Atta & Flour,Ready,,,22
+KS0022,KS0022-0111,111,Atta & Flour,Corn Flour Loose,Loose,Corn Flour,200 g,22,Ready,Atta & Flour,Ready,,,22
+KS0022,KS0022-0112,112,Atta & Flour,Corn Flour Loose,Loose,Corn Flour,500 g,55,Ready,Atta & Flour,Ready,,,22
+KS0022,KS0022-0113,113,Atta & Flour,Corn Flour Loose,Loose,Corn Flour,1 kg,110,Ready,Atta & Flour,Ready,,,22
+KS0023,KS0023-0114,114,Atta & Flour,Corn Flour Branded,Branded,Corn Flour,1 kg,120,Ready,Atta & Flour,Ready,Add the brand name,,23
+KS0024,KS0024-0115,115,Atta & Flour,Rice Flour Branded,Branded,Rice Flour,500 g,40,Ready,Atta & Flour,Ready,Add the brand name,,24
+KS0024,KS0024-0116,116,Atta & Flour,Rice Flour Branded,Branded,Rice Flour,1 kg,80,Ready,Atta & Flour,Ready,Add the brand name,,24
+KS0025,KS0025-0117,117,Atta & Flour,Ragi Flour Branded,Branded,Ragi Flour,500 g,45,Ready,Atta & Flour,Ready,Add the brand name,,25
+KS0025,KS0025-0118,118,Atta & Flour,Ragi Flour Branded,Branded,Ragi Flour,1 kg,90,Ready,Atta & Flour,Ready,Add the brand name,,25
+KS0026,KS0026-0119,119,Atta & Flour,jonna flour loose,Loose,Jowar Flour,50 g,4,Ready,Atta & Flour,Ready,,,26
+KS0026,KS0026-0120,120,Atta & Flour,jonna flour loose,Loose,Jowar Flour,100 g,8,Ready,Atta & Flour,Ready,,,26
+KS0026,KS0026-0121,121,Atta & Flour,jonna flour loose,Loose,Jowar Flour,200 g,16,Ready,Atta & Flour,Ready,,,26
+KS0026,KS0026-0122,122,Atta & Flour,jonna flour loose,Loose,Jowar Flour,500 g,40,Ready,Atta & Flour,Ready,,,26
+KS0026,KS0026-0123,123,Atta & Flour,jonna flour loose,Loose,Jowar Flour,1 kg,80,Ready,Atta & Flour,Ready,,,26
+KS0027,KS0027-0124,124,Rava,sooji loose,Loose,Bombay Rava (Sooji),50 g,2.75,Ready,Rava,Ready,,,27
+KS0027,KS0027-0125,125,Rava,sooji loose,Loose,Bombay Rava (Sooji),100 g,5.5,Ready,Rava,Ready,,,27
+KS0027,KS0027-0126,126,Rava,sooji loose,Loose,Bombay Rava (Sooji),200 g,11,Ready,Rava,Ready,,,27
+KS0027,KS0027-0127,127,Rava,sooji loose,Loose,Bombay Rava (Sooji),500 g,27.5,Ready,Rava,Ready,,,27
+KS0027,KS0027-0128,128,Rava,sooji loose,Loose,Bombay Rava (Sooji),1 kg,55,Ready,Rava,Ready,,,27
+KS0028,KS0028-0129,129,Rava,Bombay Rava (Sooji) Lalitha,Lalitha,Bombay Rava (Sooji),1 kg,64,Ready,Rava,Ready,Sealed pack,,28
+KS0029,KS0029-0130,130,Rava,idli rava loose,Loose,Idli Rava,50 g,2.75,Ready,Rava,Ready,,,29
+KS0029,KS0029-0131,131,Rava,idli rava loose,Loose,Idli Rava,100 g,5.5,Ready,Rava,Ready,,,29
+KS0029,KS0029-0132,132,Rava,idli rava loose,Loose,Idli Rava,200 g,11,Ready,Rava,Ready,,,29
+KS0029,KS0029-0133,133,Rava,idli rava loose,Loose,Idli Rava,500 g,27.5,Ready,Rava,Ready,,,29
+KS0029,KS0029-0134,134,Rava,idli rava loose,Loose,Idli Rava,1 kg,55,Ready,Rava,Ready,,,29
+KS0030,KS0030-0135,135,Rava,Idli Rava Lalitha,Lalitha,Idli Rava,1 kg,65,Ready,Rava,Ready,Sealed pack,,30
+KS0031,KS0031-0136,136,Rava,goduma rava,Loose,Wheat Rava,50 g,3,Ready,Rava,Ready,,,31
+KS0031,KS0031-0137,137,Rava,goduma rava,Loose,Wheat Rava,100 g,6,Ready,Rava,Ready,,,31
+KS0031,KS0031-0138,138,Rava,goduma rava,Loose,Wheat Rava,200 g,12,Ready,Rava,Ready,,,31
+KS0031,KS0031-0139,139,Rava,goduma rava,Loose,Wheat Rava,500 g,30,Ready,Rava,Ready,,,31
+KS0031,KS0031-0140,140,Rava,goduma rava,Loose,Wheat Rava,1 kg,60,Ready,Rava,Ready,,,31
+KS0032,KS0032-0141,141,Dals & Pulses,mongal dal,Loose,Moong Dal,50 g,6.5,Ready,Dals & Pulses,Ready,,,32
+KS0032,KS0032-0142,142,Dals & Pulses,mongal dal,Loose,Moong Dal,100 g,13,Ready,Dals & Pulses,Ready,,,32
+KS0032,KS0032-0143,143,Dals & Pulses,mongal dal,Loose,Moong Dal,200 g,26,Ready,Dals & Pulses,Ready,,,32
+KS0032,KS0032-0144,144,Dals & Pulses,mongal dal,Loose,Moong Dal,500 g,65,Ready,Dals & Pulses,Ready,,,32
+KS0032,KS0032-0145,145,Dals & Pulses,mongal dal,Loose,Moong Dal,1 kg,130,Ready,Dals & Pulses,Ready,,,32
+KS0033,KS0033-0146,146,Dals & Pulses,masoor dal,Loose,Masoor Dal,50 g,8,Ready,Dals & Pulses,Ready,,,33
+KS0033,KS0033-0147,147,Dals & Pulses,masoor dal,Loose,Masoor Dal,100 g,16,Ready,Dals & Pulses,Ready,,,33
+KS0033,KS0033-0148,148,Dals & Pulses,masoor dal,Loose,Masoor Dal,200 g,32,Ready,Dals & Pulses,Ready,,,33
+KS0033,KS0033-0149,149,Dals & Pulses,masoor dal,Loose,Masoor Dal,500 g,80,Ready,Dals & Pulses,Ready,,,33
+KS0033,KS0033-0150,150,Dals & Pulses,masoor dal,Loose,Masoor Dal,1 kg,160,Ready,Dals & Pulses,Ready,,,33
+KS0034,KS0034-0151,151,Dals & Pulses,chana dal,Loose,Chana Dal,50 g,5.5,Ready,Dals & Pulses,Ready,,,34
+KS0034,KS0034-0152,152,Dals & Pulses,chana dal,Loose,Chana Dal,100 g,11,Ready,Dals & Pulses,Ready,,,34
+KS0034,KS0034-0153,153,Dals & Pulses,chana dal,Loose,Chana Dal,200 g,22,Ready,Dals & Pulses,Ready,,,34
+KS0034,KS0034-0154,154,Dals & Pulses,chana dal,Loose,Chana Dal,500 g,55,Ready,Dals & Pulses,Ready,,,34
+KS0034,KS0034-0155,155,Dals & Pulses,chana dal,Loose,Chana Dal,1 kg,110,Ready,Dals & Pulses,Ready,,,34
+KS0035,KS0035-0156,156,Dals & Pulses,urad dal,Loose,Urad Dal,50 g,7.5,Ready,Dals & Pulses,Ready,,,35
+KS0035,KS0035-0157,157,Dals & Pulses,urad dal,Loose,Urad Dal,100 g,15,Ready,Dals & Pulses,Ready,,,35
+KS0035,KS0035-0158,158,Dals & Pulses,urad dal,Loose,Urad Dal,200 g,30,Ready,Dals & Pulses,Ready,,,35
+KS0035,KS0035-0159,159,Dals & Pulses,urad dal,Loose,Urad Dal,500 g,75,Ready,Dals & Pulses,Ready,,,35
+KS0035,KS0035-0160,160,Dals & Pulses,urad dal,Loose,Urad Dal,1 kg,150,Ready,Dals & Pulses,Ready,,,35
+KS0036,KS0036-0161,161,Dals & Pulses,Urad Dal Double Horse,Double Horse,Urad Dal,1 kg,165,Ready,Dals & Pulses,Ready,Sealed pack,,36
+KS0037,KS0037-0162,162,Dals & Pulses,Pesara Pappu Loose (Pottu),Loose (Pottu),Pesara Pappu,50 g,7,Ready,Dals & Pulses,Ready,,,37
+KS0037,KS0037-0163,163,Dals & Pulses,Pesara Pappu Loose (Pottu),Loose (Pottu),Pesara Pappu,100 g,14,Ready,Dals & Pulses,Ready,,,37
+KS0037,KS0037-0164,164,Dals & Pulses,Pesara Pappu Loose (Pottu),Loose (Pottu),Pesara Pappu,200 g,28,Ready,Dals & Pulses,Ready,,,37
+KS0037,KS0037-0165,165,Dals & Pulses,Pesara Pappu Loose (Pottu),Loose (Pottu),Pesara Pappu,500 g,70,Ready,Dals & Pulses,Ready,,,37
+KS0037,KS0037-0166,166,Dals & Pulses,Pesara Pappu Loose (Pottu),Loose (Pottu),Pesara Pappu,1 kg,140,Ready,Dals & Pulses,Ready,,,37
+KS0038,KS0038-0167,167,Dals & Pulses,chanagalu( bombay),Loose,Chickpeas (Bombay Chanagalu),50 g,6.5,Ready,Dals & Pulses,Ready,,,38
+KS0038,KS0038-0168,168,Dals & Pulses,chanagalu( bombay),Loose,Chickpeas (Bombay Chanagalu),100 g,13,Ready,Dals & Pulses,Ready,,,38
+KS0038,KS0038-0169,169,Dals & Pulses,chanagalu( bombay),Loose,Chickpeas (Bombay Chanagalu),200 g,26,Ready,Dals & Pulses,Ready,,,38
+KS0038,KS0038-0170,170,Dals & Pulses,chanagalu( bombay),Loose,Chickpeas (Bombay Chanagalu),500 g,65,Ready,Dals & Pulses,Ready,,,38
+KS0038,KS0038-0171,171,Dals & Pulses,chanagalu( bombay),Loose,Chickpeas (Bombay Chanagalu),1 kg,130,Ready,Dals & Pulses,Ready,,,38
+KS0039,KS0039-0172,172,Dals & Pulses,black chanagalu,Loose (Pottu),Black Chana,50 g,5.5,Ready,Dals & Pulses,Ready,,,39
+KS0039,KS0039-0173,173,Dals & Pulses,black chanagalu,Loose (Pottu),Black Chana,100 g,11,Ready,Dals & Pulses,Ready,,,39
+KS0039,KS0039-0174,174,Dals & Pulses,black chanagalu,Loose (Pottu),Black Chana,200 g,22,Ready,Dals & Pulses,Ready,,,39
+KS0039,KS0039-0175,175,Dals & Pulses,black chanagalu,Loose (Pottu),Black Chana,500 g,55,Ready,Dals & Pulses,Ready,,,39
+KS0039,KS0039-0176,176,Dals & Pulses,black chanagalu,Loose (Pottu),Black Chana,1 kg,110,Ready,Dals & Pulses,Ready,,,39
+KS0040,KS0040-0177,177,Dals & Pulses,thoor dal,Loose,Toor Dal,50 g,7.5,Ready,Dals & Pulses,Ready,,,40
+KS0040,KS0040-0178,178,Dals & Pulses,thoor dal,Loose,Toor Dal,100 g,15,Ready,Dals & Pulses,Ready,,,40
+KS0040,KS0040-0179,179,Dals & Pulses,thoor dal,Loose,Toor Dal,200 g,30,Ready,Dals & Pulses,Ready,,,40
+KS0040,KS0040-0180,180,Dals & Pulses,thoor dal,Loose,Toor Dal,500 g,75,Ready,Dals & Pulses,Ready,,,40
+KS0040,KS0040-0181,181,Dals & Pulses,thoor dal,Loose,Toor Dal,1 kg,150,Ready,Dals & Pulses,Ready,,,40
+KS0041,KS0041-0182,182,"Sugar, Salt & Jaggery",Sugar Loose,Loose,Sugar,50 g,3.25,Ready,"Sugar, Salt & Jaggery",Ready,,,41
+KS0041,KS0041-0183,183,"Sugar, Salt & Jaggery",Sugar Loose,Loose,Sugar,100 g,6.5,Ready,"Sugar, Salt & Jaggery",Ready,,,41
+KS0041,KS0041-0184,184,"Sugar, Salt & Jaggery",Sugar Loose,Loose,Sugar,200 g,13,Ready,"Sugar, Salt & Jaggery",Ready,,,41
+KS0041,KS0041-0185,185,"Sugar, Salt & Jaggery",Sugar Loose,Loose,Sugar,500 g,32.5,Ready,"Sugar, Salt & Jaggery",Ready,,,41
+KS0041,KS0041-0186,186,"Sugar, Salt & Jaggery",Sugar Loose,Loose,Sugar,1 kg,65,Ready,"Sugar, Salt & Jaggery",Ready,,,41
+KS0042,KS0042-0187,187,"Sugar, Salt & Jaggery",Salt Aashirvaad,Aashirvaad,Salt,1 kg,30,Check,"Sugar, Salt & Jaggery",Check,"List says ""ashirvaad multigrain"" under salt: confirm the product",,42
+KS0043,KS0043-0188,188,"Sugar, Salt & Jaggery",Salt Tata,Tata,Salt,1 kg,30,Ready,"Sugar, Salt & Jaggery",Ready,Sealed pack,,43
+KS0044,KS0044-0189,189,"Sugar, Salt & Jaggery",Rock Salt,,Rock Salt,1 kg,20,Ready,"Sugar, Salt & Jaggery",Ready,,,44
+KS0045,KS0045-0190,190,"Sugar, Salt & Jaggery",Jaggery (Bellam) Square,Square,Jaggery (Bellam),50 g,4,Ready,"Sugar, Salt & Jaggery",Ready,,,45
+KS0045,KS0045-0191,191,"Sugar, Salt & Jaggery",Jaggery (Bellam) Square,Square,Jaggery (Bellam),100 g,8,Ready,"Sugar, Salt & Jaggery",Ready,,,45
+KS0045,KS0045-0192,192,"Sugar, Salt & Jaggery",Jaggery (Bellam) Square,Square,Jaggery (Bellam),200 g,16,Ready,"Sugar, Salt & Jaggery",Ready,,,45
+KS0045,KS0045-0193,193,"Sugar, Salt & Jaggery",Jaggery (Bellam) Square,Square,Jaggery (Bellam),500 g,40,Ready,"Sugar, Salt & Jaggery",Ready,,,45
+KS0045,KS0045-0194,194,"Sugar, Salt & Jaggery",Jaggery (Bellam) Square,Square,Jaggery (Bellam),1 kg,80,Ready,"Sugar, Salt & Jaggery",Ready,,,45
+KS0046,KS0046-0195,195,"Sugar, Salt & Jaggery",Jaggery (Bellam) Round,Round,Jaggery (Bellam),50 g,4,Ready,"Sugar, Salt & Jaggery",Ready,,,46
+KS0046,KS0046-0196,196,"Sugar, Salt & Jaggery",Jaggery (Bellam) Round,Round,Jaggery (Bellam),100 g,8,Ready,"Sugar, Salt & Jaggery",Ready,,,46
+KS0046,KS0046-0197,197,"Sugar, Salt & Jaggery",Jaggery (Bellam) Round,Round,Jaggery (Bellam),200 g,16,Ready,"Sugar, Salt & Jaggery",Ready,,,46
+KS0046,KS0046-0198,198,"Sugar, Salt & Jaggery",Jaggery (Bellam) Round,Round,Jaggery (Bellam),500 g,40,Ready,"Sugar, Salt & Jaggery",Ready,,,46
+KS0046,KS0046-0199,199,"Sugar, Salt & Jaggery",Jaggery (Bellam) Round,Round,Jaggery (Bellam),1 kg,80,Ready,"Sugar, Salt & Jaggery",Ready,,,46
+KS0047,KS0047-0200,200,"Oil, Ghee & Dairy Fats",Cooking Oil Freedom,Freedom,Cooking Oil,1 kg column (1 L?),175,Check,"Oil, Ghee & Dairy Fats",Check,Confirm whether this is 1 L or 1 kg,,47
+KS0048,KS0048-0201,201,"Oil, Ghee & Dairy Fats",Cooking Oil Freedom,Freedom,Cooking Oil,5 kg,885,Ready,"Oil, Ghee & Dairy Fats",Ready,,,48
+KS0049,KS0049-0202,202,"Oil, Ghee & Dairy Fats",Cooking Oil Gold Drop,Gold Drop,Cooking Oil,1 kg column (1 L?),175,Check,"Oil, Ghee & Dairy Fats",Check,Confirm whether this is 1 L or 1 kg,,49
+KS0050,KS0050-0203,203,"Oil, Ghee & Dairy Fats",Cooking Oil Gold Drop,Gold Drop,Cooking Oil,5 kg,875,Ready,"Oil, Ghee & Dairy Fats",Ready,,,50
+KS0051,KS0051-0204,204,"Oil, Ghee & Dairy Fats",Groundnut Oil Vijaya,Vijaya,Groundnut Oil,1 kg column (1 L?),185,Check,"Oil, Ghee & Dairy Fats",Check,Confirm whether this is 1 L or 1 kg,,51
+KS0052,KS0052-0205,205,"Oil, Ghee & Dairy Fats",Rice Bran Oil Freedom,Freedom,Rice Bran Oil,1 kg column (1 L?),185,Check,"Oil, Ghee & Dairy Fats",Check,Confirm whether this is 1 L or 1 kg,,52
+KS0053,KS0053-0206,206,"Oil, Ghee & Dairy Fats",Mustard Oil Fortune,Fortune,Mustard Oil,1 kg column (1 L?),260,Check,"Oil, Ghee & Dairy Fats",Check,Confirm whether this is 1 L or 1 kg,,53
+KS0054,KS0054-0207,207,"Oil, Ghee & Dairy Fats",Mustard Oil Freedom,Freedom,Mustard Oil,1 kg column (1 L?),230,Check,"Oil, Ghee & Dairy Fats",Check,Confirm whether this is 1 L or 1 kg,,54
+KS0055,KS0055-0208,208,"Oil, Ghee & Dairy Fats",Ghee GRB,GRB,Ghee,50 g,59,Ready,"Oil, Ghee & Dairy Fats",Ready,,,55
+KS0056,KS0056-0209,209,"Oil, Ghee & Dairy Fats",Ghee GRB,GRB,Ghee,100 g,110,Ready,"Oil, Ghee & Dairy Fats",Ready,,,56
+KS0057,KS0057-0210,210,"Oil, Ghee & Dairy Fats",Ghee GRB,GRB,Ghee,200 g,210,Ready,"Oil, Ghee & Dairy Fats",Ready,,,57
+KS0058,KS0058-0211,211,"Oil, Ghee & Dairy Fats",Ghee GRB,GRB,Ghee,500 g,475,Ready,"Oil, Ghee & Dairy Fats",Ready,,,58
+KS0059,KS0059-0212,212,"Oil, Ghee & Dairy Fats",Dalda,,Dalda,50 g,25,Ready,"Oil, Ghee & Dairy Fats",Ready,,,59
+KS0060,KS0060-0213,213,Spices & Masala,Turmeric Powder Aashirvaad,Aashirvaad,Turmeric Powder,50 g,20,Ready,Spices & Masala,Ready,,,60
+KS0061,KS0061-0214,214,Spices & Masala,Chilli Powder Aashirvaad,Aashirvaad,Chilli Powder,200 g,140,Ready,Spices & Masala,Ready,,,61
+KS0062,KS0062-0215,215,Spices & Masala,Chilli Powder Aashirvaad,Aashirvaad,Chilli Powder,500 g,260,Ready,Spices & Masala,Ready,,,62
+KS0063,KS0063-0216,216,Spices & Masala,Chilli Powder Aachi,Aachi,Chilli Powder,500 g,240,Ready,Spices & Masala,Ready,,,63
+KS0064,KS0064-0217,217,Spices & Masala,Coriander Powder Aashirvaad,Aashirvaad,Coriander Powder,50 g,20,Ready,Spices & Masala,Ready,,,64
+KS0065,KS0065-0218,218,Spices & Masala,Jeera (Cumin Seeds) Loose,Loose,Jeera (Cumin Seeds),50 g,25,Ready,Spices & Masala,Ready,,,65
+KS0065,KS0065-0219,219,Spices & Masala,Jeera (Cumin Seeds) Loose,Loose,Jeera (Cumin Seeds),100 g,50,Ready,Spices & Masala,Ready,,,65
+KS0065,KS0065-0220,220,Spices & Masala,Jeera (Cumin Seeds) Loose,Loose,Jeera (Cumin Seeds),200 g,100,Ready,Spices & Masala,Ready,,,65
+KS0065,KS0065-0221,221,Spices & Masala,Jeera (Cumin Seeds) Loose,Loose,Jeera (Cumin Seeds),250 g,125,Ready,Spices & Masala,Ready,,,65
+KS0065,KS0065-0222,222,Spices & Masala,Jeera (Cumin Seeds) Loose,Loose,Jeera (Cumin Seeds),500 g,250,Ready,Spices & Masala,Ready,,,65
+KS0066,KS0066-0223,223,Spices & Masala,Mustard Seeds Loose,Loose,Mustard Seeds,50 g,15,Ready,Spices & Masala,Ready,1 kg rate worked out from ₹15 per 50 g,,66
+KS0066,KS0066-0224,224,Spices & Masala,Mustard Seeds Loose,Loose,Mustard Seeds,100 g,30,Ready,Spices & Masala,Ready,1 kg rate worked out from ₹15 per 50 g,,66
+KS0066,KS0066-0225,225,Spices & Masala,Mustard Seeds Loose,Loose,Mustard Seeds,200 g,60,Ready,Spices & Masala,Ready,1 kg rate worked out from ₹15 per 50 g,,66
+KS0066,KS0066-0226,226,Spices & Masala,Mustard Seeds Loose,Loose,Mustard Seeds,500 g,150,Ready,Spices & Masala,Ready,1 kg rate worked out from ₹15 per 50 g,,66
+KS0066,KS0066-0227,227,Spices & Masala,Mustard Seeds Loose,Loose,Mustard Seeds,1 kg,300,Ready,Spices & Masala,Ready,1 kg rate worked out from ₹15 per 50 g,,66
+KS0067,KS0067-0228,228,Spices & Masala,Black Pepper Loose,Loose,Black Pepper,50 g,50,Check,Spices & Masala,Check,1 kg rate worked out from ₹10 per 10 g: confirm,,67
+KS0067,KS0067-0229,229,Spices & Masala,Black Pepper Loose,Loose,Black Pepper,100 g,100,Check,Spices & Masala,Check,1 kg rate worked out from ₹10 per 10 g: confirm,,67
+KS0067,KS0067-0230,230,Spices & Masala,Black Pepper Loose,Loose,Black Pepper,200 g,200,Check,Spices & Masala,Check,1 kg rate worked out from ₹10 per 10 g: confirm,,67
+KS0067,KS0067-0231,231,Spices & Masala,Black Pepper Loose,Loose,Black Pepper,500 g,500,Check,Spices & Masala,Check,1 kg rate worked out from ₹10 per 10 g: confirm,,67
+KS0067,KS0067-0232,232,Spices & Masala,Black Pepper Loose,Loose,Black Pepper,1 kg,1000,Check,Spices & Masala,Check,1 kg rate worked out from ₹10 per 10 g: confirm,,67
+KS0068,KS0068-0233,233,Spices & Masala,Fenugreek (Menthulu) Loose,Loose,Fenugreek (Menthulu),50 g,7.5,Ready,Spices & Masala,Ready,,,68
+KS0068,KS0068-0234,234,Spices & Masala,Fenugreek (Menthulu) Loose,Loose,Fenugreek (Menthulu),100 g,15,Ready,Spices & Masala,Ready,,,68
+KS0068,KS0068-0235,235,Spices & Masala,Fenugreek (Menthulu) Loose,Loose,Fenugreek (Menthulu),200 g,30,Ready,Spices & Masala,Ready,,,68
+KS0068,KS0068-0236,236,Spices & Masala,Fenugreek (Menthulu) Loose,Loose,Fenugreek (Menthulu),500 g,75,Ready,Spices & Masala,Ready,,,68
+KS0068,KS0068-0237,237,Spices & Masala,Fenugreek (Menthulu) Loose,Loose,Fenugreek (Menthulu),1 kg,150,Ready,Spices & Masala,Ready,,,68
+KS0069,KS0069-0238,238,Spices & Masala,Dry Red Chilli Loose,Loose,Dry Red Chilli,50 g,19,Ready,Spices & Masala,Ready,,,69
+KS0069,KS0069-0239,239,Spices & Masala,Dry Red Chilli Loose,Loose,Dry Red Chilli,100 g,38,Ready,Spices & Masala,Ready,,,69
+KS0069,KS0069-0240,240,Spices & Masala,Dry Red Chilli Loose,Loose,Dry Red Chilli,200 g,76,Ready,Spices & Masala,Ready,,,69
+KS0069,KS0069-0241,241,Spices & Masala,Dry Red Chilli Loose,Loose,Dry Red Chilli,500 g,190,Ready,Spices & Masala,Ready,,,69
+KS0069,KS0069-0242,242,Spices & Masala,Dry Red Chilli Loose,Loose,Dry Red Chilli,1 kg,380,Ready,Spices & Masala,Ready,,,69
+KS0070,KS0070-0243,243,Spices & Masala,Garam Masala Everest,Everest,Garam Masala,10 g,5,Ready,Spices & Masala,Ready,,,70
+KS0071,KS0071-0244,244,Spices & Masala,Garam Masala Everest,Everest,Garam Masala,50 g,56,Ready,Spices & Masala,Ready,,,71
+KS0072,KS0072-0245,245,Spices & Masala,Sambar Powder MTR,MTR,Sambar Powder,100 g,84,Ready,Spices & Masala,Ready,,,72
+KS0073,KS0073-0246,246,Spices & Masala,Rasam Powder MTR,MTR,Rasam Powder,₹5 sachet,5,Ready,Spices & Masala,Ready,,,73
+KS0074,KS0074-0247,247,Spices & Masala,Biryani Masala Everest,Everest,Biryani Masala,₹5 sachet,5,Ready,Spices & Masala,Ready,,,74
+KS0075,KS0075-0248,248,Spices & Masala,Biryani Masala Everest,Everest,Biryani Masala,50 g,40,Ready,Spices & Masala,Ready,,,75
+KS0076,KS0076-0249,249,Spices & Masala,Chicken Masala Everest,Everest,Chicken Masala,10 g,5,Ready,Spices & Masala,Ready,,,76
+KS0077,KS0077-0250,250,Spices & Masala,Chicken Masala Everest,Everest,Chicken Masala,50 g,52,Ready,Spices & Masala,Ready,,,77
+KS0078,KS0078-0251,251,Spices & Masala,Chat Masala Everest,Everest,Chat Masala,₹5 sachet,5,Ready,Spices & Masala,Ready,,,78
+KS0079,KS0079-0252,252,Spices & Masala,Chat Masala Everest,Everest,Chat Masala,₹10 pack,10,Ready,Spices & Masala,Ready,,,79
+KS0080,KS0080-0253,253,Spices & Masala,Egg Masala Everest,Everest,Egg Masala,₹5 sachet,5,Ready,Spices & Masala,Ready,,,80
+KS0081,KS0081-0254,254,Spices & Masala,Jeera Powder,,Jeera Powder,₹10 pack,10,Ready,Spices & Masala,Ready,,,81
+KS0082,KS0082-0255,255,Spices & Masala,Cloves (Lavangam),,Cloves (Lavangam),₹10 pack,10,Ready,Spices & Masala,Ready,,,82
+KS0083,KS0083-0256,256,Spices & Masala,Bay Leaves (Biryani Leaves),,Bay Leaves (Biryani Leaves),₹10 pack,10,Ready,Spices & Masala,Ready,,,83
+KS0084,,,Spices & Masala,Mutton Masala Everest,Everest,Mutton Masala,,,,Spices & Masala,Price missing,,,84
+KS0085,KS0085-0257,257,Spices & Masala,Cardamom / Cinnamon,,Cardamom / Cinnamon,₹10 pack,10,Check,Spices & Masala,Check,"List says ""cardamom(dalchin)"". Dalchini is cinnamon: which one?",,85
+KS0086,KS0086-0258,258,Spices & Masala,Whole Garam Masala,,Whole Garam Masala,not given,20,Check,Spices & Masala,Check,₹20 sits in the 250 g column: confirm size,,86
+KS0087,KS0087-0259,259,Spices & Masala,Star Anise (Anasapuvvu),,Star Anise (Anasapuvvu),not given,10,Check,Spices & Masala,Check,Confirm pack size,,87
+KS0088,KS0088-0260,260,Spices & Masala,Ginger Garlic / Ginger Paste,,Ginger Garlic / Ginger Paste,₹5 pack,5,Check,Spices & Masala,Check,"List says ""ginger paste""",,88
+KS0089,KS0089-0261,261,Spices & Masala,Ginger Garlic / Ginger Paste,,Ginger Garlic / Ginger Paste,₹10 pack,10,Check,Spices & Masala,Check,"List says ""ginger paste""",,89
+KS0090,KS0090-0262,262,Spices & Masala,Ginger Garlic / Ginger Paste,,Ginger Garlic / Ginger Paste,₹20 pack,20,Check,Spices & Masala,Check,"List says ""ginger paste""",,90
+KS0091,KS0091-0263,263,Dry Fruits & Nuts,Peanuts (Palli) Loose,Loose,Peanuts (Palli),50 g,8.5,Ready,Dry Fruits & Nuts,Ready,,,91
+KS0091,KS0091-0264,264,Dry Fruits & Nuts,Peanuts (Palli) Loose,Loose,Peanuts (Palli),100 g,17,Ready,Dry Fruits & Nuts,Ready,,,91
+KS0091,KS0091-0265,265,Dry Fruits & Nuts,Peanuts (Palli) Loose,Loose,Peanuts (Palli),200 g,34,Ready,Dry Fruits & Nuts,Ready,,,91
+KS0091,KS0091-0266,266,Dry Fruits & Nuts,Peanuts (Palli) Loose,Loose,Peanuts (Palli),500 g,85,Ready,Dry Fruits & Nuts,Ready,,,91
+KS0091,KS0091-0267,267,Dry Fruits & Nuts,Peanuts (Palli) Loose,Loose,Peanuts (Palli),1 kg,170,Ready,Dry Fruits & Nuts,Ready,,,91
+KS0092,KS0092-0268,268,Dry Fruits & Nuts,Cashews Loose,Loose,Cashews,50 g,50,Ready,Dry Fruits & Nuts,Ready,,,92
+KS0092,KS0092-0269,269,Dry Fruits & Nuts,Cashews Loose,Loose,Cashews,100 g,100,Ready,Dry Fruits & Nuts,Ready,,,92
+KS0092,KS0092-0270,270,Dry Fruits & Nuts,Cashews Loose,Loose,Cashews,200 g,200,Ready,Dry Fruits & Nuts,Ready,,,92
+KS0092,KS0092-0271,271,Dry Fruits & Nuts,Cashews Loose,Loose,Cashews,250 g,250,Ready,Dry Fruits & Nuts,Ready,,,92
+KS0092,KS0092-0272,272,Dry Fruits & Nuts,Cashews Loose,Loose,Cashews,500 g,500,Ready,Dry Fruits & Nuts,Ready,,,92
+KS0093,KS0093-0273,273,Dry Fruits & Nuts,Almonds,,Almonds,50 g,60,Ready,Dry Fruits & Nuts,Ready,,,93
+KS0093,KS0093-0274,274,Dry Fruits & Nuts,Almonds,,Almonds,100 g,120,Ready,Dry Fruits & Nuts,Ready,,,93
+KS0093,KS0093-0275,275,Dry Fruits & Nuts,Almonds,,Almonds,200 g,240,Ready,Dry Fruits & Nuts,Ready,,,93
+KS0093,KS0093-0276,276,Dry Fruits & Nuts,Almonds,,Almonds,500 g,600,Ready,Dry Fruits & Nuts,Ready,,,93
+KS0093,KS0093-0277,277,Dry Fruits & Nuts,Almonds,,Almonds,1 kg,1200,Ready,Dry Fruits & Nuts,Ready,,,93
+KS0094,KS0094-0278,278,Dry Fruits & Nuts,Dry Coconut Loose,Loose,Dry Coconut,50 g,22,Ready,Dry Fruits & Nuts,Ready,,,94
+KS0094,KS0094-0279,279,Dry Fruits & Nuts,Dry Coconut Loose,Loose,Dry Coconut,100 g,44,Ready,Dry Fruits & Nuts,Ready,,,94
+KS0094,KS0094-0280,280,Dry Fruits & Nuts,Dry Coconut Loose,Loose,Dry Coconut,200 g,88,Ready,Dry Fruits & Nuts,Ready,,,94
+KS0094,KS0094-0281,281,Dry Fruits & Nuts,Dry Coconut Loose,Loose,Dry Coconut,500 g,220,Ready,Dry Fruits & Nuts,Ready,,,94
+KS0094,KS0094-0282,282,Dry Fruits & Nuts,Dry Coconut Loose,Loose,Dry Coconut,1 kg,440,Ready,Dry Fruits & Nuts,Ready,,,94
+KS0095,KS0095-0283,283,Vegetables,Ginger,,Ginger,50 g,8,Ready,Vegetables,Ready,,,95
+KS0095,KS0095-0284,284,Vegetables,Ginger,,Ginger,100 g,16,Ready,Vegetables,Ready,,,95
+KS0095,KS0095-0285,285,Vegetables,Ginger,,Ginger,200 g,32,Ready,Vegetables,Ready,,,95
+KS0095,KS0095-0286,286,Vegetables,Ginger,,Ginger,500 g,80,Ready,Vegetables,Ready,,,95
+KS0095,KS0095-0287,287,Vegetables,Ginger,,Ginger,1 kg,160,Ready,Vegetables,Ready,,,95
+KS0096,KS0096-0288,288,Vegetables,Garlic,,Garlic,50 g,10,Ready,Vegetables,Ready,,,96
+KS0096,KS0096-0289,289,Vegetables,Garlic,,Garlic,100 g,20,Ready,Vegetables,Ready,,,96
+KS0096,KS0096-0290,290,Vegetables,Garlic,,Garlic,200 g,40,Ready,Vegetables,Ready,,,96
+KS0096,KS0096-0291,291,Vegetables,Garlic,,Garlic,500 g,100,Ready,Vegetables,Ready,,,96
+KS0096,KS0096-0292,292,Vegetables,Garlic,,Garlic,1 kg,200,Ready,Vegetables,Ready,,,96
+KS0097,KS0097-0293,293,"Sauces, Noodles & Ready Food",Jam Kissan,Kissan,Jam,not given,25,Check,"Sauces, Noodles & Ready Food",Check,Confirm size,,97
+KS0098,KS0098-0294,294,"Sauces, Noodles & Ready Food",Red Chilli Sauce,,Red Chilli Sauce,200 g,50,Ready,"Sauces, Noodles & Ready Food",Ready,,,98
+KS0099,KS0099-0295,295,"Sauces, Noodles & Ready Food",Green Chilli Sauce,,Green Chilli Sauce,200 g,50,Ready,"Sauces, Noodles & Ready Food",Ready,,,99
+KS0100,KS0100-0296,296,"Sauces, Noodles & Ready Food",Mayonnaise Hellmann's,Hellmann's,Mayonnaise,200 g,40,Check,"Sauces, Noodles & Ready Food",Check,Confirm size/price,,100
+KS0101,KS0101-0297,297,"Sauces, Noodles & Ready Food",Veg Mayonnaise (Eggless),,Veg Mayonnaise (Eggless),25 g,10,Ready,"Sauces, Noodles & Ready Food",Ready,,,101
+KS0102,KS0102-0298,298,"Sauces, Noodles & Ready Food",Pasta Loose,Loose,Pasta,50 g,5,Ready,"Sauces, Noodles & Ready Food",Ready,,,102
+KS0102,KS0102-0299,299,"Sauces, Noodles & Ready Food",Pasta Loose,Loose,Pasta,100 g,10,Ready,"Sauces, Noodles & Ready Food",Ready,,,102
+KS0102,KS0102-0300,300,"Sauces, Noodles & Ready Food",Pasta Loose,Loose,Pasta,200 g,20,Ready,"Sauces, Noodles & Ready Food",Ready,,,102
+KS0102,KS0102-0301,301,"Sauces, Noodles & Ready Food",Pasta Loose,Loose,Pasta,500 g,50,Ready,"Sauces, Noodles & Ready Food",Ready,,,102
+KS0102,KS0102-0302,302,"Sauces, Noodles & Ready Food",Pasta Loose,Loose,Pasta,1 kg,100,Ready,"Sauces, Noodles & Ready Food",Ready,,,102
+KS0103,KS0103-0303,303,"Sauces, Noodles & Ready Food",Noodles Loose,Loose,Noodles,500 g,500,Check,"Sauces, Noodles & Ready Food",Check,₹500 for 500 g looks too high: confirm,,103
+KS0104,,,"Sauces, Noodles & Ready Food",Maggi Noodles Maggi,Maggi,Maggi Noodles,,,,"Sauces, Noodles & Ready Food",Price missing,"List says ""similar"": add sizes and MRP",,104
+KS0105,,,"Sauces, Noodles & Ready Food",YiPPee Noodles Sunfeast,Sunfeast,YiPPee Noodles,,,,"Sauces, Noodles & Ready Food",Price missing,"List says ""similar"": add sizes and MRP",,105
+KS0106,,,"Sauces, Noodles & Ready Food",Vermicelli Bambino,Bambino,Vermicelli,,,,"Sauces, Noodles & Ready Food",Price missing,"List says ""similar"": add sizes and MRP",,106
+KS0107,,,Pickles,Mango Pickle (Aachi),,Mango Pickle (Aachi),,,,Pickles,Price missing,,,107
+KS0108,,,Pickles,Mango Pickle (Priya),,Mango Pickle (Priya),,,,Pickles,Price missing,,,108
+KS0109,,,Pickles,Gongura Pickle,,Gongura Pickle,,,,Pickles,Price missing,,,109
+KS0110,,,Pickles,Tomato Pickle,,Tomato Pickle,,,,Pickles,Price missing,,,110
+KS0111,,,Pickles,Red Chilli Pickle,,Red Chilli Pickle,,,,Pickles,Price missing,,,111
+KS0112,,,Pickles,Lemon Pickle,,Lemon Pickle,,,,Pickles,Price missing,,,112
+KS0113,,,Pickles,Amla Pickle (Priya),,Amla Pickle (Priya),,,,Pickles,Price missing,,,113
+KS0114,,,Soap & Personal Care,Soaps (all brands),,Soaps (all brands),,,,Soap & Personal Care,Price missing,,,114
+KS0115,,,Soap & Personal Care,Dettol Soap,,Dettol Soap,,,,Soap & Personal Care,Price missing,,,115
+KS0116,,,Soap & Personal Care,Parachute Oil,,Parachute Oil,,,,Soap & Personal Care,Price missing,Sold at MRP: add size and MRP,,116
+KS0117,,,Soap & Personal Care,Bajaj Almond Oil,,Bajaj Almond Oil,,,,Soap & Personal Care,Price missing,Sold at MRP: add size and MRP,,117
+KS0118,,,Soap & Personal Care,Vatika Oil,,Vatika Oil,,,,Soap & Personal Care,Price missing,Sold at MRP: add size and MRP,,118
+KS0119,,,Soap & Personal Care,Parachute Jasmine Oil,,Parachute Jasmine Oil,,,,Soap & Personal Care,Price missing,Sold at MRP: add size and MRP,,119
+KS0120,,,Soap & Personal Care,Parachute Aloe Vera Oil,,Parachute Aloe Vera Oil,,,,Soap & Personal Care,Price missing,Sold at MRP: add size and MRP,,120
+KS0121,,,Soap & Personal Care,Navratna Oil,,Navratna Oil,,,,Soap & Personal Care,Price missing,Sold at MRP: add size and MRP,,121
+KS0122,,,Soap & Personal Care,Shampoos,,Shampoos,,,,Soap & Personal Care,Price missing,Sold at MRP: add size and MRP,,122
+KS0123,,,Soap & Personal Care,Fair & Lovely,,Fair & Lovely,,,,Soap & Personal Care,Price missing,Sold at MRP: add size and MRP,,123
+KS0124,,,Soap & Personal Care,Rose Water,,Rose Water,,,,Soap & Personal Care,Price missing,Sold at MRP: add size and MRP,,124
+KS0125,,,Soap & Personal Care,Hair Colour (Garnier),,Hair Colour (Garnier),,,,Soap & Personal Care,Price missing,Sold at MRP: add size and MRP,,125
+KS0126,,,Soap & Personal Care,Hair Colour (Banjara etc.),,Hair Colour (Banjara etc.),,,,Soap & Personal Care,Price missing,Sold at MRP: add size and MRP,,126
+KS0127,,,Oral Care,Toothpaste (all brands),,Toothpaste (all brands),,,,Oral Care,Price missing,Add MRP,,127
+KS0128,,,Oral Care,Ajay Toothbrush,,Ajay Toothbrush,,,,Oral Care,Price missing,Add MRP,,128
+KS0129,,,Oral Care,Colgate Toothbrush,,Colgate Toothbrush,,,,Oral Care,Price missing,Add MRP,,129
+KS0130,,,Oral Care,Sensodyne Toothbrush,,Sensodyne Toothbrush,,,,Oral Care,Price missing,Add MRP,,130
+KS0131,,,Oral Care,Oral-B Toothbrush,,Oral-B Toothbrush,,,,Oral Care,Price missing,Add MRP,,131
+KS0132,,,Tea & Coffee,Gemini,,Gemini,,,,Tea & Coffee,Price missing,Sold at MRP: add size and MRP,,132
+KS0133,,,Tea & Coffee,Taj Mahal Tea,,Taj Mahal Tea,,,,Tea & Coffee,Price missing,Sold at MRP: add size and MRP,,133
+KS0134,,,Tea & Coffee,Chakra Gold Tea,,Chakra Gold Tea,,,,Tea & Coffee,Price missing,Sold at MRP: add size and MRP,,134
+KS0135,,,Tea & Coffee,Red Label Tea,,Red Label Tea,,,,Tea & Coffee,Price missing,Sold at MRP: add size and MRP,,135
+KS0136,,,Tea & Coffee,3 Roses Tea,,3 Roses Tea,,,,Tea & Coffee,Price missing,Sold at MRP: add size and MRP,,136
+KS0137,,,Tea & Coffee,Bru Coffee,,Bru Coffee,,,,Tea & Coffee,Price missing,Sold at MRP: add size and MRP,,137
+KS0138,,,Tea & Coffee,Continental Coffee,,Continental Coffee,,,,Tea & Coffee,Price missing,Sold at MRP: add size and MRP,,138
+KS0139,,,Tea & Coffee,Sunrise Coffee,,Sunrise Coffee,,,,Tea & Coffee,Price missing,Sold at MRP: add size and MRP,,139
+KS0140,KS0140-0304,304,Tea & Coffee,Boost,,Boost,₹5 sachet,5,Check,Tea & Coffee,Check,Confirm what ₹5 and ₹10 box mean,,140
+KS0141,KS0141-0305,305,Tea & Coffee,Horlicks,,Horlicks,₹5 sachet,5,Check,Tea & Coffee,Check,Confirm what ₹5 and ₹10 box mean,,141
+KS0142,KS0142-0306,306,Tea & Coffee,Boost,,Boost,₹10 box,10,Check,Tea & Coffee,Check,Confirm what ₹5 and ₹10 box mean,,142
+KS0143,KS0143-0307,307,Tea & Coffee,Horlicks,,Horlicks,₹10 box,10,Check,Tea & Coffee,Check,Confirm what ₹5 and ₹10 box mean,,143
+KS0144,,,Cleaning & Household,Detergents,,Detergents,,,,Cleaning & Household,Price missing,Add size and MRP,,144
+KS0145,,,Cleaning & Household,XXX Soap,,XXX Soap,,,,Cleaning & Household,Price missing,Add size and MRP,,145
+KS0146,,,Cleaning & Household,Rin,,Rin,,,,Cleaning & Household,Price missing,Add size and MRP,,146
+KS0147,,,Cleaning & Household,Surf Excel,,Surf Excel,,,,Cleaning & Household,Price missing,Add size and MRP,,147
+KS0148,,,Cleaning & Household,Ariel,,Ariel,,,,Cleaning & Household,Price missing,Add size and MRP,,148
+KS0149,,,Cleaning & Household,Tide,,Tide,,,,Cleaning & Household,Price missing,Add size and MRP,,149
+KS0150,,,Cleaning & Household,Wheel,,Wheel,,,,Cleaning & Household,Price missing,Add size and MRP,,150
+KS0151,,,Cleaning & Household,Vim Bar,,Vim Bar,,,,Cleaning & Household,Price missing,Add size and MRP,,151
+KS0152,,,Cleaning & Household,Vim Liquid,,Vim Liquid,,,,Cleaning & Household,Price missing,Add size and MRP,,152
+KS0153,,,Cleaning & Household,Dettol Hand Wash,,Dettol Hand Wash,,,,Cleaning & Household,Price missing,Add size and MRP,,153
+KS0154,,,Cleaning & Household,Dettol Liquid,,Dettol Liquid,,,,Cleaning & Household,Price missing,Add size and MRP,,154
+KS0155,,,Cleaning & Household,Lizol,,Lizol,,,,Cleaning & Household,Price missing,Add size and MRP,,155
+KS0156,,,Cleaning & Household,Domex,,Domex,,,,Cleaning & Household,Price missing,Add size and MRP,,156
+KS0157,,,Cleaning & Household,Harpic (Red),,Harpic (Red),,,,Cleaning & Household,Price missing,Add size and MRP,,157
+KS0158,,,Cleaning & Household,Harpic (Blue),,Harpic (Blue),,,,Cleaning & Household,Price missing,Add size and MRP,,158
+KS0159,,,Cleaning & Household,Odonil Room Freshener,,Odonil Room Freshener,,,,Cleaning & Household,Price missing,Add size and MRP,,159
+KS0160,,,Cleaning & Household,HIT,,HIT,,,,Cleaning & Household,Price missing,Add size and MRP,,160
+KS0161,,,Cleaning & Household,Every Day Bulbs,,Every Day Bulbs,,,,Cleaning & Household,Price missing,Add size and MRP,,161
+KS0162,KS0162-0308,308,Cleaning & Household,Hand Wash Wipro,Wipro,Hand Wash,Buy 1 Get 1,85,Ready,Cleaning & Household,Ready,,,162
+KS0163,KS0163-0309,309,Cleaning & Household,Phenyl,,Phenyl,not given,35,Ready,Cleaning & Household,Ready,,,163
+KS0164,KS0164-0310,310,Cleaning & Household,Toilet Acid,,Toilet Acid,not given,35,Ready,Cleaning & Household,Ready,,,164
+KS0165,KS0165-0311,311,Cleaning & Household,Bleaching Powder,,Bleaching Powder,pack,30,Ready,Cleaning & Household,Ready,,,165
+KS0166,KS0166-0312,312,Cleaning & Household,Steel Scrubber (Giffy),,Steel Scrubber (Giffy),1 pc,15,Ready,Cleaning & Household,Ready,,,166
+KS0167,KS0167-0313,313,Cleaning & Household,Broom (Normal),,Broom (Normal),1 pc,25,Ready,Cleaning & Household,Ready,,,167
+KS0168,KS0168-0314,314,Cleaning & Household,Broom Stick (Tejas),,Broom Stick (Tejas),1 pc,100,Ready,Cleaning & Household,Ready,,,168
+KS0169,KS0169-0315,315,Cleaning & Household,Broom Stick (Galaxy),,Broom Stick (Galaxy),1 pc,90,Ready,Cleaning & Household,Ready,,,169
+KS0170,KS0170-0316,316,Cleaning & Household,Good Knight Liquid,,Good Knight Liquid,refill,89,Ready,Cleaning & Household,Ready,,,170
+KS0171,KS0171-0317,317,Cleaning & Household,Good Knight Coil/Cards,,Good Knight Coil/Cards,10 pcs,40,Ready,Cleaning & Household,Ready,,,171
+KS0172,KS0172-0318,318,Cleaning & Household,All Out,,All Out,10 pcs,40,Ready,Cleaning & Household,Ready,,,172
+KS0173,KS0173-0319,319,Disposables,Disposable Item (Single),,Disposable Item (Single),1 pc,2,Ready,Disposables,Ready,,,173
+KS0174,KS0174-0320,320,Disposables,Disposable Item (Set),,Disposable Item (Set),set,35,Ready,Disposables,Ready,,,174
+KS0175,KS0175-0321,321,Disposables,Jumbo Glass (Single),,Jumbo Glass (Single),1 pc,3,Ready,Disposables,Ready,,,175
+KS0176,KS0176-0322,322,Disposables,Jumbo Glass (Set),,Jumbo Glass (Set),set,75,Ready,Disposables,Ready,,,176
+KS0177,KS0177-0323,323,Disposables,Paper Plates Buffet,Buffet,Paper Plates,10 pcs,30,Ready,Disposables,Ready,,,177
+KS0178,KS0178-0324,324,Disposables,Paper Plates Buffet Standard,Buffet Standard,Paper Plates,20 pcs,65,Ready,Disposables,Ready,,,178
+KS0179,KS0179-0325,325,Disposables,Tiffin Plates (Small),,Tiffin Plates (Small),pack,20,Ready,Disposables,Ready,,,179
+KS0180,KS0180-0326,326,Pooja Needs,Pooja Oil Vijaya,Vijaya,Pooja Oil,not given,100,Check,Pooja Needs,Check,Confirm size,,180
+KS0181,,,Pooja Needs,Pooja Oil Anurag,Anurag,Pooja Oil,,,,Pooja Needs,Price missing,,,181
+KS0182,,,Pooja Needs,Agarbatti (Cycle),,Agarbatti (Cycle),,,,Pooja Needs,Price missing,,,182
+KS0183,,,Pooja Needs,Agarbatti (Mangaldeep),,Agarbatti (Mangaldeep),,,,Pooja Needs,Price missing,,,183
+KS0184,,,Pooja Needs,Jet Black,,Jet Black,,,,Pooja Needs,Price missing,,,184
+KS0185,KS0185-0327,327,Pooja Needs,Camphor (Karpuram),,Camphor (Karpuram),₹10 pack,10,Ready,Pooja Needs,Ready,,,185
+KS0186,KS0186-0328,328,Pooja Needs,Camphor (Karpuram),,Camphor (Karpuram),₹50 pack,50,Ready,Pooja Needs,Ready,,,186
+KS0187,KS0187-0329,329,Pooja Needs,Camphor (Karpuram),,Camphor (Karpuram),₹80 pack,80,Ready,Pooja Needs,Ready,,,187
+KS0188,KS0188-0330,330,Pooja Needs,Kumkum,,Kumkum,₹5 pack,5,Ready,Pooja Needs,Ready,,,188
+KS0189,KS0189-0331,331,Pooja Needs,Kumkum,,Kumkum,₹10 pack,10,Ready,Pooja Needs,Ready,,,189
+KS0190,KS0190-0332,332,Pooja Needs,Kumkum,,Kumkum,₹20 pack,20,Ready,Pooja Needs,Ready,,,190
+KS0191,KS0191-0333,333,Pooja Needs,Cotton Wicks (Othulu),,Cotton Wicks (Othulu),₹10 pack,10,Ready,Pooja Needs,Ready,,,191
+KS0192,KS0192-0334,334,Pooja Needs,Cotton Wicks (Othulu),,Cotton Wicks (Othulu),₹20 pack,20,Ready,Pooja Needs,Ready,,,192
+KS0193,,,Biscuits,Marie Gold,,Marie Gold,,,,Biscuits,Price missing,Add pack sizes and MRP,,193
+KS0194,,,Biscuits,Dark Fantasy,,Dark Fantasy,,,,Biscuits,Price missing,Add pack sizes and MRP,,194
+KS0195,,,Biscuits,Good Day,,Good Day,,,,Biscuits,Price missing,Add pack sizes and MRP,,195
+KS0196,,,Biscuits,Monaco,,Monaco,,,,Biscuits,Price missing,Add pack sizes and MRP,,196
+KS0197,,,Biscuits,Bourbon,,Bourbon,,,,Biscuits,Price missing,Add pack sizes and MRP,,197
+KS0198,,,Biscuits,Krackjack,,Krackjack,,,,Biscuits,Price missing,Add pack sizes and MRP,,198
+KS0199,,,Biscuits,Moms Magic,,Moms Magic,,,,Biscuits,Price missing,Add pack sizes and MRP,,199
+KS0200,,,Biscuits,Jim Jam,,Jim Jam,,,,Biscuits,Price missing,Add pack sizes and MRP,,200
+KS0201,,,Biscuits,Hide & Seek,,Hide & Seek,,,,Biscuits,Price missing,Add pack sizes and MRP,,201
+KS0202,,,Biscuits,Oreo,,Oreo,,,,Biscuits,Price missing,Add pack sizes and MRP,,202
+KS0203,,,Biscuits,Happy Happy,,Happy Happy,,,,Biscuits,Price missing,Add pack sizes and MRP,,203
+KS0204,,,Biscuits,50-50,,50-50,,,,Biscuits,Price missing,Add pack sizes and MRP,,204
+KS0205,,,Biscuits,50-50 Maska Chaska,,50-50 Maska Chaska,,,,Biscuits,Price missing,Add pack sizes and MRP,,205
+KS0206,,,Biscuits,Milk Biscuits,,Milk Biscuits,,,,Biscuits,Price missing,Add pack sizes and MRP,,206
+KS0207,,,Chocolates & Candy,Cadbury Silk (all types),,Cadbury Silk (all types),,,,Chocolates & Candy,Price missing,Add sizes and MRP,,207
+KS0208,,,Chocolates & Candy,5 Star,,5 Star,,,,Chocolates & Candy,Price missing,Add sizes and MRP,,208
+KS0209,,,Chocolates & Candy,Snickers,,Snickers,,,,Chocolates & Candy,Price missing,Add sizes and MRP,,209
+KS0210,,,Chocolates & Candy,Fruit Bars (Naturo),,Fruit Bars (Naturo),,,,Chocolates & Candy,Price missing,Add sizes and MRP,,210
+KS0211,,,Chocolates & Candy,Choki Choki,,Choki Choki,,,,Chocolates & Candy,Price missing,Add sizes and MRP,,211
+KS0212,,,Chocolates & Candy,Kinder Joy,,Kinder Joy,,,,Chocolates & Candy,Price missing,Add sizes and MRP,,212
+KS0213,,,Chocolates & Candy,Boomer,,Boomer,,,,Chocolates & Candy,Price missing,Add sizes and MRP,,213
+KS0214,,,Chocolates & Candy,Chupa Chups,,Chupa Chups,,,,Chocolates & Candy,Price missing,Add sizes and MRP,,214
+KS0215,,,Chocolates & Candy,Center Fresh,,Center Fresh,,,,Chocolates & Candy,Price missing,Add sizes and MRP,,215
+KS0216,,,Chocolates & Candy,Center Fruit,,Center Fruit,,,,Chocolates & Candy,Price missing,Add sizes and MRP,,216
+KS0217,,,Chocolates & Candy,Happydent,,Happydent,,,,Chocolates & Candy,Price missing,Add sizes and MRP,,217
+KS0218,,,Chocolates & Candy,Vicks,,Vicks,,,,Chocolates & Candy,Price missing,Add sizes and MRP,,218
+KS0219,,,Chocolates & Candy,Alpenliebe,,Alpenliebe,,,,Chocolates & Candy,Price missing,Add sizes and MRP,,219
+KS0220,KS0220-0335,335,Snacks & Drinks,ACT II Popcorn,,ACT II Popcorn,₹10 pack,10,Ready,Snacks & Drinks,Ready,,,220
+KS0221,KS0221-0336,336,Snacks & Drinks,Appadam Annapurna,Annapurna,Appadam,not given,35,Check,Snacks & Drinks,Check,Confirm size,,221
+KS0222,KS0222-0337,337,Snacks & Drinks,Puffed Rice (Murmura) Venkateshwara,Venkateshwara,Puffed Rice (Murmura),not given,45,Check,Snacks & Drinks,Check,Confirm weight,,222
+KS0223,KS0223-0338,338,Snacks & Drinks,Puffed Rice (Murmura) Kurnool,Kurnool,Puffed Rice (Murmura),not given,60,Check,Snacks & Drinks,Check,Confirm weight,,223
+KS0224,,,Snacks & Drinks,Snacks (general),,Snacks (general),,,,Snacks & Drinks,Price missing,"Add each item, size and MRP",,224
+KS0225,,,Snacks & Drinks,Paper Boat Guava (Low Calorie),,Paper Boat Guava (Low Calorie),,,,Snacks & Drinks,Price missing,"Add each item, size and MRP",,225
+KS0226,,,Snacks & Drinks,Kwality Wall's Ice Creams,,Kwality Wall's Ice Creams,,,,Snacks & Drinks,Price missing,"Add each item, size and MRP",,226
+KS0227,,,Snacks & Drinks,Campa Drinks,,Campa Drinks,,,,Snacks & Drinks,Price missing,"Add each item, size and MRP",,227
+KS0228,,,Snacks & Drinks,Water Kinley,Kinley,Water,,,,Snacks & Drinks,Price missing,,,228
+KS0229,,,Snacks & Drinks,Water Kinley,Kinley,Water,,,,Snacks & Drinks,Price missing,,,229
+KS0230,,,Snacks & Drinks,Water Independence,Independence,Water,,,,Snacks & Drinks,Price missing,,,230
+KS0231,,,Snacks & Drinks,Water Independence,Independence,Water,,,,Snacks & Drinks,Price missing,,,231
+KS0232,,,Snacks & Drinks,Water Bisleri,Bisleri,Water,,,,Snacks & Drinks,Price missing,,,232
+KS0233,,,Snacks & Drinks,Water Bisleri,Bisleri,Water,,,,Snacks & Drinks,Price missing,,,233
+KS0234,,,Dairy & Bakery,Milk Dodla Toned,Dodla Toned,Milk,,,,Dairy & Bakery,Price missing,,,234
+KS0235,,,Dairy & Bakery,Curd Dodla Toned,Dodla Toned,Curd,,,,Dairy & Bakery,Price missing,,,235
+KS0236,,,Dairy & Bakery,Milk Dodla Full Cream,Dodla Full Cream,Milk,,,,Dairy & Bakery,Price missing,,,236
+KS0237,,,Dairy & Bakery,Curd Dodla Full Cream,Dodla Full Cream,Curd,,,,Dairy & Bakery,Price missing,,,237
+KS0238,,,Dairy & Bakery,Milk Heritage,Heritage,Milk,,,,Dairy & Bakery,Price missing,,,238
+KS0239,,,Dairy & Bakery,Curd Heritage,Heritage,Curd,,,,Dairy & Bakery,Price missing,,,239
+KS0240,,,Dairy & Bakery,Milk Sangam,Sangam,Milk,,,,Dairy & Bakery,Price missing,,,240
+KS0241,,,Dairy & Bakery,Curd Sangam,Sangam,Curd,,,,Dairy & Bakery,Price missing,,,241
+KS0242,KS0242-0339,339,Dairy & Bakery,Cheese Slices Heritage,Heritage,Cheese Slices,5 slices,80,Ready,Dairy & Bakery,Ready,,,242
+KS0243,KS0243-0340,340,Dairy & Bakery,Butter Heritage,Heritage,Butter,100 g,70,Ready,Dairy & Bakery,Ready,,,243
+KS0244,KS0244-0341,341,Dairy & Bakery,Paneer Heritage,Heritage,Paneer,200 g,114,Ready,Dairy & Bakery,Ready,,,244
+KS0245,KS0245-0342,342,Dairy & Bakery,Eggs,,Eggs,1 pc,7,Ready,Dairy & Bakery,Ready,,,245
+KS0246,KS0246-0343,343,Dairy & Bakery,Milk Bread Nandas,Nandas,Milk Bread,450 g,60,Ready,Dairy & Bakery,Ready,,,246
+KS0247,KS0247-0344,344,Dairy & Bakery,Milk Bread Nandas,Nandas,Milk Bread,200 g,30,Ready,Dairy & Bakery,Ready,,,247
+KS0248,KS0248-0345,345,Dairy & Bakery,Brown Bread Nandas,Nandas,Brown Bread,450 g,60,Ready,Dairy & Bakery,Ready,,,248
+KS0249,KS0249-0346,346,Dairy & Bakery,Buns,,Buns,2 pcs,10,Ready,Dairy & Bakery,Ready,,,249
+KS0250,KS0250-0347,347,Dairy & Bakery,Small Buns,,Small Buns,5 pcs,25,Ready,Dairy & Bakery,Ready,,,250
+LY001,LY001-0348,348,Lay's Chips,Lay's Classic Salted,Lay's,Lay's Classic Salted,51 g,20,Check,Lay's Chips,Check,MRP from a Blinkit listing: match it to the printed packet,LY001.jpg,251
+LY002,LY002-0349,349,Lay's Chips,Lay's Classic Salted,Lay's,Lay's Classic Salted,75 g,35,Check,Lay's Chips,Check,MRP from a Zepto listing: match it to the printed packet,LY002.jpg,252
+LY003,LY003-0350,350,Lay's Chips,Lay's Classic Salted,Lay's,Lay's Classic Salted,80 g x 3,144,Check,Lay's Chips,Check,MRP from a Instamart listing: match it to the printed packet,LY003.jpg,253
+LY004,LY004-0351,351,Lay's Chips,Lay's Classic Salted,Lay's,Lay's Classic Salted,80 g x 4,192,Check,Lay's Chips,Check,MRP from a Zepto listing: match it to the printed packet,LY004.jpg,254
+LY005,LY005-0352,352,Lay's Chips,Lay's India's Magic Masala,Lay's,Lay's India's Magic Masala,26 g,10,Check,Lay's Chips,Check,MRP from a Instamart listing: match it to the printed packet,LY005.jpg,255
+LY006,LY006-0353,353,Lay's Chips,Lay's India's Magic Masala,Lay's,Lay's India's Magic Masala,52.9 g or 58 g,25,Check,Lay's Chips,Check,MRP from a Zepto listing: match it to the printed packet,LY006.jpg,256
+LY007,LY007-0354,354,Lay's Chips,Lay's India's Magic Masala,Lay's,Lay's India's Magic Masala,75 g,35,Check,Lay's Chips,Check,MRP from a Zepto listing: match it to the printed packet,LY007.jpg,257
+LY008,LY008-0355,355,Lay's Chips,Lay's India's Magic Masala,Lay's,Lay's India's Magic Masala,143 g,81,Check,Lay's Chips,Check,MRP from a Blinkit listing: match it to the printed packet. No image link found,,258
+LY009,LY009-0356,356,Lay's Chips,Lay's India's Magic Masala,Lay's,Lay's India's Magic Masala,52.9 g x 2,50,Check,Lay's Chips,Check,MRP from a Instamart listing: match it to the printed packet,LY009.jpg,259
+LY010,LY010-0357,357,Lay's Chips,Lay's India's Magic Masala,Lay's,Lay's India's Magic Masala,75 g x 2,70,Check,Lay's Chips,Check,MRP from a Blinkit listing: match it to the printed packet. No image link found,,260
+LY011,LY011-0358,358,Lay's Chips,Lay's India's Magic Masala,Lay's,Lay's India's Magic Masala,75 g x 3,105,Check,Lay's Chips,Check,MRP from a Blinkit listing: match it to the printed packet. No image link found,,261
+LY012,LY012-0359,359,Lay's Chips,Lay's India's Magic Masala,Lay's,Lay's India's Magic Masala,80 g x 2,96,Check,Lay's Chips,Check,MRP from a Zepto listing: match it to the printed packet,LY012.jpg,262
+LY013,LY013-0360,360,Lay's Chips,Lay's India's Magic Masala,Lay's,Lay's India's Magic Masala,80 g x 3,144,Check,Lay's Chips,Check,MRP from a Zepto listing: match it to the printed packet,LY013.jpg,263
+LY014,LY014-0361,361,Lay's Chips,Lay's American Style Cream & Onion,Lay's,Lay's American Style Cream & Onion,48 g or 58 g,25,Check,Lay's Chips,Check,MRP from a Zepto listing: match it to the printed packet,LY014.jpg,264
+LY015,LY015-0362,362,Lay's Chips,Lay's American Style Cream & Onion,Lay's,Lay's American Style Cream & Onion,80 g,48,Check,Lay's Chips,Check,MRP from a Blinkit listing: match it to the printed packet,LY015.jpg,265
+LY016,LY016-0363,363,Lay's Chips,Lay's American Style Cream & Onion,Lay's,Lay's American Style Cream & Onion,143 g,85,Check,Lay's Chips,Check,MRP from a Blinkit listing: match it to the printed packet,LY016.jpg,266
+LY017,LY017-0364,364,Lay's Chips,Lay's American Style Cream & Onion,Lay's,Lay's American Style Cream & Onion,80 g x 4,200,Check,Lay's Chips,Check,MRP from a Zepto listing: match it to the printed packet,LY017.jpg,267
+LY018,LY018-0365,365,Lay's Chips,Lay's West Indies Hot n Sweet Chilli,Lay's,Lay's West Indies Hot n Sweet Chilli,48 g or 58 g,25,Check,Lay's Chips,Check,MRP from a Zepto listing: match it to the printed packet,LY018.jpg,268
+LY019,LY019-0366,366,Lay's Chips,Lay's West Indies Hot n Sweet Chilli,Lay's,Lay's West Indies Hot n Sweet Chilli,58 g x 2,50,Check,Lay's Chips,Check,MRP from a Instamart listing: match it to the printed packet,LY019.jpg,269
+LY020,LY020-0367,367,Lay's Chips,Lay's West Indies Hot n Sweet Chilli,Lay's,Lay's West Indies Hot n Sweet Chilli,80 g x 2,100,Check,Lay's Chips,Check,MRP from a Instamart listing: match it to the printed packet,LY020.jpg,270
+LY021,LY021-0368,368,Lay's Chips,Lay's West Indies Hot n Sweet Chilli,Lay's,Lay's West Indies Hot n Sweet Chilli,80 g x 3,144,Check,Lay's Chips,Check,MRP from a Blinkit listing: match it to the printed packet,LY021.jpg,271
+LY022,LY022-0369,369,Lay's Chips,Lay's West Indies Hot n Sweet Chilli,Lay's,Lay's West Indies Hot n Sweet Chilli,82 g x 3,144,Check,Lay's Chips,Check,MRP from a Zepto listing: match it to the printed packet,LY022.jpg,272
+LY023,LY023-0370,370,Lay's Chips,Lay's Spanish Tomato Tango,Lay's,Lay's Spanish Tomato Tango,48 g or 58 g,25,Check,Lay's Chips,Check,MRP from a Blinkit listing: match it to the printed packet. No image link found,,273
+LY024,LY024-0371,371,Lay's Chips,Lay's Spanish Tomato Tango,Lay's,Lay's Spanish Tomato Tango,75 g,35,Check,Lay's Chips,Check,MRP from a Zepto listing: match it to the printed packet,LY024.jpg,274
+LY025,LY025-0372,372,Lay's Chips,Lay's Spanish Tomato Tango,Lay's,Lay's Spanish Tomato Tango,80 g,50,Check,Lay's Chips,Check,MRP from a Instamart listing: match it to the printed packet,LY025.jpg,275
+LY026,LY026-0373,373,Lay's Chips,Lay's Spanish Tomato Tango,Lay's,Lay's Spanish Tomato Tango,80 g x 2,100,Check,Lay's Chips,Check,MRP from a Instamart listing: match it to the printed packet,LY026.jpg,276
+LY027,LY027-0374,374,Lay's Chips,Lay's Spanish Tomato Tango,Lay's,Lay's Spanish Tomato Tango,80 g x 3,150,Check,Lay's Chips,Check,MRP from a Instamart listing: match it to the printed packet,LY027.jpg,277
+LY028,LY028-0375,375,Lay's Chips,Lay's Chile Limon,Lay's,Lay's Chile Limon,48 g or 58 g,25,Check,Lay's Chips,Check,MRP from a Zepto listing: match it to the printed packet,LY028.jpg,278
+LY029,LY029-0376,376,Lay's Chips,Lay's Chile Limon,Lay's,Lay's Chile Limon,78 g,50,Check,Lay's Chips,Check,MRP from a Zepto listing: match it to the printed packet,LY029.jpg,279
+LY030,LY030-0377,377,Lay's Chips,Lay's Hot Chips Style Asian Fiery Chilli,Lay's,Lay's Hot Chips Style Asian Fiery Chilli,54 g,25,Check,Lay's Chips,Check,MRP from a Instamart listing: match it to the printed packet,LY030.jpg,280
+LY031,LY031-0378,378,Lay's Chips,Lay's Sizzling Hot,Lay's,Lay's Sizzling Hot,52.9 g,20,Check,Lay's Chips,Check,MRP from a Blinkit listing: match it to the printed packet. No image link found,,281
+LY032,LY032-0379,379,Lay's Chips,Lay's Crispz Herb & Onion,Lay's,Lay's Crispz Herb & Onion,50.8 g,20,Check,Lay's Chips,Check,MRP from a Blinkit listing: match it to the printed packet. No image link found,,282
+LY033,LY033-0380,380,Lay's Chips,Lay's Shanghai Smoky Chicken (non-veg flavour name),Lay's,Lay's Shanghai Smoky Chicken (non-veg flavour name),48 g,25,Check,Lay's Chips,Check,MRP from a Blinkit listing: match it to the printed packet. No image link found,,283
+LY034,LY034-0381,381,Lay's Chips,Lay's Extra Barbecue (imported),Lay's,Lay's Extra Barbecue (imported),25 g,199,Check,Lay's Chips,Check,MRP from a Blinkit listing: match it to the printed packet,LY034.jpg,284
+LY035,LY035-0382,382,Lay's Chips,Lay's Classic Lime & Chili (imported),Lay's,Lay's Classic Lime & Chili (imported),44 g,199,Check,Lay's Chips,Check,MRP from a Blinkit listing: match it to the printed packet,LY035.jpg,285
