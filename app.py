@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import base64
+import ast
 import json
 import os
 import re
@@ -63,10 +64,27 @@ def normalize_mobile(value: Any) -> str:
 def catalog_data() -> dict[str, Any]:
     source = (ROOT / "static" / "catalog.js").read_text(encoding="utf-8")
     start, end = source.index("{"), source.rindex("}") + 1
-    data = json.loads(source[start:end])
+    catalog_json = re.sub(
+        r"([{,]\s*)([A-Za-z_$][\w$]*)(\s*:)",
+        r'\1"\2"\3',
+        source[start:end],
+    )
+    catalog_json = re.sub(
+        r"(:\s*)'(?:\\.|[^'\\])*'(?=\s*[,}])",
+        lambda match: match.group(1) + json.dumps(
+            ast.literal_eval(match.group(0).split(":", 1)[1].strip()),
+            ensure_ascii=False,
+        ),
+        catalog_json,
+    )
+    catalog_json = re.sub(r",(\s*[}\]])", r"\1", catalog_json)
+    data = json.loads(catalog_json)
     data["version"] = f"{data.get('version', 'default')}-precise-product-photos-v2"
     for product in data["products"]:
         image_url = product.get("image_url", "")
+        if image_url.startswith("./"):
+            image_url = image_url[2:]
+            product["image_url"] = image_url
         if image_url.startswith("static/"):
             product["image_url"] = f"/{image_url}"
     return data
@@ -91,30 +109,36 @@ def connect_db() -> sqlite3.Connection:
     DATABASE.parent.mkdir(parents=True, exist_ok=True)
     connection = sqlite3.connect(DATABASE, timeout=15, isolation_level=None)
     connection.row_factory = sqlite3.Row
-    connection.execute(
-        "CREATE TABLE IF NOT EXISTS app_state "
-        "(id INTEGER PRIMARY KEY CHECK (id = 1), payload TEXT NOT NULL, updated_at TEXT NOT NULL)"
-    )
-    connection.execute("BEGIN IMMEDIATE")
-    row = connection.execute("SELECT payload FROM app_state WHERE id = 1").fetchone()
-    latest_catalog = initial_state()
-    if row is None:
-        payload = json.dumps(latest_catalog, ensure_ascii=False)
+    try:
+        connection.execute("PRAGMA busy_timeout = 15000")
+        connection.execute("PRAGMA journal_mode = WAL")
         connection.execute(
-            "INSERT INTO app_state (id, payload, updated_at) VALUES (1, ?, ?)",
-            (payload, now()),
+            "CREATE TABLE IF NOT EXISTS app_state "
+            "(id INTEGER PRIMARY KEY CHECK (id = 1), payload TEXT NOT NULL, updated_at TEXT NOT NULL)"
         )
-    else:
-        payload = row["payload"]
-    g.connection = connection
-    g.state = json.loads(payload)
-    g.state_dirty = False
-    if g.state.get("catalog_version") != latest_catalog["catalog_version"]:
-        g.state["products"] = latest_catalog["products"]
-        g.state["categories"] = latest_catalog["categories"]
-        g.state["trolley_items"] = []
-        g.state["catalog_version"] = latest_catalog["catalog_version"]
-        g.state_dirty = True
+        connection.execute("BEGIN IMMEDIATE")
+        row = connection.execute("SELECT payload FROM app_state WHERE id = 1").fetchone()
+        latest_catalog = initial_state()
+        if row is None:
+            payload = json.dumps(latest_catalog, ensure_ascii=False)
+            connection.execute(
+                "INSERT INTO app_state (id, payload, updated_at) VALUES (1, ?, ?)",
+                (payload, now()),
+            )
+        else:
+            payload = row["payload"]
+        g.connection = connection
+        g.state = json.loads(payload)
+        g.state_dirty = False
+        if g.state.get("catalog_version") != latest_catalog["catalog_version"]:
+            g.state["products"] = latest_catalog["products"]
+            g.state["categories"] = latest_catalog["categories"]
+            g.state["trolley_items"] = []
+            g.state["catalog_version"] = latest_catalog["catalog_version"]
+            g.state_dirty = True
+    except BaseException:
+        connection.close()
+        raise
 
 
 @app.before_request

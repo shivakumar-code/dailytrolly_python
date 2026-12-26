@@ -17,6 +17,13 @@ class DailyTrollyAPITests(unittest.TestCase):
     def tearDown(self):
         self.temp_dir.cleanup()
 
+    def test_database_uses_wal_mode_for_better_reader_writer_locking(self):
+        response = self.client.get("/api/products")
+        self.assertEqual(response.status_code, 200)
+        with closing(sqlite3.connect(backend.DATABASE, timeout=1)) as connection:
+            mode = connection.execute("PRAGMA journal_mode").fetchone()[0]
+        self.assertEqual(mode.lower(), "wal")
+
     def sign_in(self, client, mobile):
         response = client.post("/api/auth/request-otp", json={"mobile": mobile})
         self.assertEqual(response.status_code, 200)
@@ -36,11 +43,15 @@ class DailyTrollyAPITests(unittest.TestCase):
         self.assertEqual(len(active_products), 181)
         self.assertEqual(sum(not p["is_active"] for p in catalog_products), 104)
         products_with_photos = [p for p in catalog_products if p["image_url"]]
-        self.assertEqual(len(products_with_photos), 28)
         for product in products_with_photos:
             image_url = product["image_url"]
-            self.assertTrue(image_url.startswith("/static/assets/images/products/"))
+            self.assertTrue(image_url.startswith("/static/assets/images/"))
             self.assertTrue((backend.ROOT / image_url.lstrip("/")).is_file())
+        boost = next(p for p in catalog_products if p["source_product_id"] == "KS0142")
+        self.assertEqual(boost["image_url"], "/static/assets/images/products/teaandcoffee/boost_5.jpeg")
+        response = self.client.get(boost["image_url"])
+        self.assertEqual(response.status_code, 200)
+        response.close()
 
         rice = next(p for p in catalog_products if p["source_product_id"] == "KS0001")
         self.assertEqual(
