@@ -1,5 +1,5 @@
 window.DT_CATALOG = {
-  version: "catalog-486-boost-horlicks-images-v7",
+  version: "catalog-486-boost-horlicks-images-v9",
   categories: [
     {
       id: 101,
@@ -561,7 +561,7 @@ window.DT_CATALOG = {
       section: "Rice",
       type: "Basmati Rice",
       description: "Choose a pack size and price for this item.",
-      image_url: "static/assets/images/products/basmatirice/dawatqueenofpunjab.jpeg",
+      image_url: "static/assets/images/products/basmatirice/queenofpunjab.jpeg",
       emoji: "🍚",
       unit: "500 g",
       mrp: 60,
@@ -664,7 +664,7 @@ window.DT_CATALOG = {
       section: "Rice",
       type: "Basmati Rice",
       description: "Choose a pack size and price for this item.",
-      image_url: "",
+      image_url: "static/assets/images/products/basmatirice/mughalbadshah.jpeg",
       emoji: "🍚",
       unit: "500 g",
       mrp: 62.5,
