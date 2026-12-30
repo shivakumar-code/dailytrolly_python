@@ -1,5 +1,5 @@
 window.DT_CATALOG = {
-  version: "catalog-486-boost-horlicks-images-v11",
+  version: "catalog-486-boost-horlicks-images-v14",
   categories: [
     {
       id: 101,
@@ -1868,8 +1868,8 @@ window.DT_CATALOG = {
       section: "Atta & Flour",
       type: "Besan",
       description: "Choose a pack size and price for this item.",
-"      image_url:"static/assets/images/products/besan/besan.jpg" 
-"      emoji: "🌾",
+image_url: "static/assets/images/products/besan/besan.jpg",
+emoji: "🌾",
       unit: "500 g",
       mrp: 55,
       selling_price: 55,
