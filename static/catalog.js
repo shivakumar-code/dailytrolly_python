@@ -745,7 +745,7 @@ window.DT_CATALOG = {
       section: "Rice",
       type: "Sona Masoori Rice",
       description: "Choose a pack size and price for this item.",
-      image_url: "",
+      image_url: "static\assets\images\products\sona masoori\cowbrandsm.jpg",
       emoji: "🍚",
       unit: "500 g",
       mrp: 45,
